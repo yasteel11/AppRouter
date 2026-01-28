@@ -1,0 +1,17 @@
+{
+  "routes": [
+    {
+      "source": "^/catalog/(.*)$",
+      "target": "/catalog/$1",
+      "destination": "srv-api",
+      "csrfProtection": false
+    },
+    {
+      "source": "^/odata/v4/catalog/(.*)$",
+      "target": "/odata/v4/catalog/$1",
+      "destination": "srv-api",
+      "csrfProtection": false
+    }
+  ],
+  "welcomeFile": "/interfacebase"
+}
